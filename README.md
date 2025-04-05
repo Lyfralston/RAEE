@@ -1,6 +1,29 @@
+
+
+<div align="center">
+
+
+# Beyond Exact Match: Semantically Reassessing Event Extraction by Large Language Models
+
+</div>
+
+<h5 align=center>
+
+[![arXiv](https://img.shields.io/badge/arXiv-2410.09418v2-b31b1b.svg)](https://arxiv.org/abs/2410.09418)
+[![hf](https://img.shields.io/badge/🤗-Hugging%20Face-blue.svg)](https://huggingface.co/datasets/Ralston/RAEE_reproduction_data)
+[![License](https://img.shields.io/badge/Code%20License-Apache%202.0-yellow)](https://github.com/Lyfralston/RAEE?tab=Apache-2.0-1-ov-file#readme)
+[![GitHub stars](https://img.shields.io/github/stars/Lyfralston/RAEE.svg?colorA=orange&colorB=orange&logo=github)](https://github.com/Lyfralston/RAEE)
+
+</h5>
+
 This is the repository for the paper [**Beyond Exact Match: Semantically Reassessing Event Extraction by Large Language Models**](https://arxiv.org/abs/2410.09418).
 
-### Reproduction of Reassessment Experiments in the Paper
+## 🔥 News
+
+- **2025 Mar 4:** Paper updated on [arXiv](https://arxiv.org/abs/2410.09418v2). Code and other resources are released.
+- **2024 Oct 12:** Paper available on [arXiv](https://arxiv.org/abs/2410.09418).
+
+## 🔁 Reproduction of Reassessment Experiments in the Paper
 
 1. Get predicted results of evaluated models and corresponding golden annotations. 
 
@@ -28,7 +51,7 @@ We provide the reassessing results in `gpt-4o-2024-05-13.tar` of [this huggingfa
 
 In this step, you may find that some results (~<1%) have formatting irregularities or cannot be parsed. This is caused by LLMs not always following the python format to generate outputs or other unexpected errors. To solve this problem, you can run `wrong_file.py`  to delete these results and reassess again.
 
-### Apply RAEE to Evaluate
+## 🚀 Apply RAEE to Evaluate
 
 RAEE can be easily applied to semantically evaluate other models in other datasets. You can follow several steps to do evaluation:
 
@@ -58,4 +81,21 @@ For example:
 ```
 
 After that, you can get evaluation results in `reassessment_results.json` file.
+
+## 📎 Citation
+
+If you find this repository useful for your research, please cite our paper:
+
+
+```bibtex
+@misc{lu2025exactmatchsemanticallyreassessing,
+      title={Beyond Exact Match: Semantically Reassessing Event Extraction by Large Language Models}, 
+      author={Yi-Fan Lu and Xian-Ling Mao and Tian Lan and Heyan Huang and Chen Xu and Xiaoyan Gao},
+      year={2025},
+      eprint={2410.09418},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2410.09418}, 
+}
+```
 
