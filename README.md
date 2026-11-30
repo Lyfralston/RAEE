@@ -20,6 +20,7 @@ This is the repository for the paper [**Beyond Exact Match: Semantically Reasses
 
 ## 🔥 News
 
+- **2026 Nov 28**: Paper accepted by [TKDE](https://www.computer.org/csdl/journal/tk).
 - **2025 Mar 4:** Paper updated on [arXiv](https://arxiv.org/abs/2410.09418v2). Code and other resources are released.
 - **2024 Oct 12:** Paper available on [arXiv](https://arxiv.org/abs/2410.09418).
 
