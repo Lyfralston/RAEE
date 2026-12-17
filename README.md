@@ -89,14 +89,16 @@ If you find this repository useful for your research, please cite our paper:
 
 
 ```bibtex
-@misc{lu2025exactmatchsemanticallyreassessing,
-      title={Beyond Exact Match: Semantically Reassessing Event Extraction by Large Language Models}, 
-      author={Yi-Fan Lu and Xian-Ling Mao and Tian Lan and Heyan Huang and Chen Xu and Xiaoyan Gao},
-      year={2025},
-      eprint={2410.09418},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2410.09418}, 
+@ARTICLE{11820941,
+  author={Lu, Yi-Fan and Mao, Xian-Ling and Lan, Tian and Wu, Zhijing and Xu, Chen and Gao, Xiaoyan and Huang, Heyan},
+  journal={IEEE Transactions on Knowledge and Data Engineering}, 
+  title={Beyond Exact Match: Semantically Reassessing Event Extraction by Large Language Models}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-15},
+  keywords={Modeling;Large language models;Computational linguistics;Conferences;Correlation;Generative Pre-trained transformer;Technology;Annotations;Labeling;Ranking (statistics);Event extraction;semantic similarity;semantic evaluation;llm-as-a-judge},
+  doi={10.1109/TKDE.2026.3759190}
 }
 ```
 
